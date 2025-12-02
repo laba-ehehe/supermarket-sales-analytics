@@ -77,7 +77,7 @@ Key Jupyter notebooks:
 
 Lan Anh Do - [LinkedIn](https://www.linkedin.com/in/lananhnguyendo/)
 
-Project Link: [GitHub](https://github.com/UF-MLforAISystems-Fall24/project-1-laba-ehehe)
+Project Link: [GitHub](https://github.com/laba-ehehe/supermarket-sales-analytics)
 
 ## Acknowledgements
 
